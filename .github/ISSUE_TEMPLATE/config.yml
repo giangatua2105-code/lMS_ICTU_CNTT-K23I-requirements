@@ -1,0 +1,15 @@
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: Xem Kanban Board
+    url: https://github.com/users/giangatua2105-code/projects
+    about: Xem trạng thái các yêu cầu trên Kanban Board
+
+  - name: Xem Traceability Matrix
+    url: https://github.com/giangatua2105-code/lMS_ICTU_CNTT-K23I-requirements/wiki/Traceability
+    about: Xem ma trận traceability NEED-FEAT-UC-SUPL
+
+  - name: Câu hỏi về quy trình RE
+    url: https://github.com/giangatua2105-code/lMS_ICTU_CNTT-K23I-requirements/discussions
+    about: Đặt câu hỏi về quy trình quản lý yêu cầu
